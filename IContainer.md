@@ -2,6 +2,7 @@
 
  - [Structure](#structure)
  - [Documentation](#documentation)
+   - [`IContainer`](#icontainer)
    - [`#contains`](#contains)
    - [`#size`](#size)
    - [`#isEmpty`](#isempty)
@@ -17,6 +18,19 @@ This interface represents the general form of any data structure that can contai
 The method signatures specified in this interface have been chosen so that the widest possibly variety of data containers can be brought under it's over-arching type specifications. Methods such as [`#size`](#size) or [`#clear`](#clear) are applicable to any number of data structures, including lists, stacks, maps, heaps, etc. These more specific data structures, as implemented in the JSDSL, will also most likely implement their own more strictly typed subsets of IContainer, such as [IList](https://github.com/jsdsl/i-list) or [IMap](https://github.com/jsdsl/i-map).
 
 ## Documentation
+
+#### `IContainer`
+
+An interface representing the general form of a data structure that contains elements.
+
+**Type Parameters**:
+ - **E** The type of the elements contained by this IContainer.
+
+```typescript
+interface IContainer<E> { ... }
+```
+
+---
 
 #### `#contains`
 
