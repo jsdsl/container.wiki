@@ -15,7 +15,7 @@
 
 This interface represents the general form of any data structure that can contain elements. This is to say that the structure in question has a finite number of distinct elements that can be retrieved out of said structure.
 
-The method signatures specified in this interface have been chosen so that the widest possibly variety of data containers can be brought under it's over-arching type specifications. Methods such as [`#size`](#size) or [`#clear`](#clear) are applicable to any number of data structures, including lists, stacks, maps, heaps, etc. These more specific data structures, as implemented in the JSDSL, will also most likely implement their own more strictly typed subsets of IContainer, such as [IList](https://github.com/jsdsl/i-list) or [IMap](https://github.com/jsdsl/i-map).
+The method signatures specified in this interface have been chosen so that the widest possibly variety of data containers can be brought under it's over-arching type specification. Methods such as [`#size`](#size) or [`#clear`](#clear) are applicable to any number of data structures, including lists, stacks, maps, heaps, etc. These more specific data structures, as implemented in the JSDSL, will also most likely implement their own more strictly typed subsets of IContainer, such as [IList](https://github.com/jsdsl/i-list) or [IMap](https://github.com/jsdsl/i-map).
 
 ## Documentation
 
